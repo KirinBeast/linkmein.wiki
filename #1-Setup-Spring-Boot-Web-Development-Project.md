@@ -113,19 +113,6 @@ public class CommonController {
 	public String getThankpage() {
 		return "thank";
 	}
-	
-	@PostMapping("/process_signup")
-	public String registerNewUser(@ModelAttribute("user") User user) {
-		userService.saveUser(user);
-		
-		System.out.println(user.getUsername());
-		System.out.println(user.getEmail());
-		System.out.println(user.getPassword());
-		
-		return "thank";
-	}
-
-
 }
 ```
 
