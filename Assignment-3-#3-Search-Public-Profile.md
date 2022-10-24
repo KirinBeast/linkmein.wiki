@@ -1,0 +1,1 @@
+## Create a search box in your dashboard page
