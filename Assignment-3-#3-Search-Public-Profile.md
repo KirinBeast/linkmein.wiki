@@ -61,3 +61,5 @@ In the code below, you can clearly see that, we try to re-use dashboard page (se
 
 ## Run your app
 Here is a video link ，with a short video to demo.
+
+https://user-images.githubusercontent.com/106136535/197535664-4f8bc654-9085-4b95-9b23-93740aaa34d4.mp4
