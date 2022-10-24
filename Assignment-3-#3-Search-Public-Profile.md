@@ -58,3 +58,5 @@ In the code below, you can clearly see that, we try to re-use dashboard page (se
 		//return "dashboard";
 	}
 ```
+
+## Run your app
