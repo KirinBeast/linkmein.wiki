@@ -121,10 +121,12 @@ public User getUserById(Integer id) {
 
 ## Update your Controller class
 ```
-@PostMapping("/update-profile")
+	@PostMapping("/update-profile")
 	public String updateUserProfile(Model model, @ModelAttribute("user") User tmp, @RequestParam("id") Integer user_id) {
 		User user = userService.getUserById(user_id);
 		
+		user.setUsername(tmp.getUsername());
+		user.setEmail(tmp.getEmail());
 		user.setFirstname(tmp.getFirstname());
 		user.setLastname(tmp.getLastname());
 		user.setCompany(tmp.getCompany());
@@ -137,4 +139,7 @@ public User getUserById(Integer id) {
 	}
 ```
 
-## 
+## Run your app
+Here is a video link ，with a short video to demo.
+
+https://user-images.githubusercontent.com/106136535/197519592-6c8263af-eb64-4de0-8adf-d833372b31ca.mp4
