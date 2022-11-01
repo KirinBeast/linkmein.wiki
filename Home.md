@@ -1,1 +1,7 @@
-Welcome to the linkmein wiki!
+Welcome to the linkedmein wiki! This project is part of the course DSE105/03 Web Development Platform for the September 2022 semester. This course is part of the programme Bachelor in Software Engineering (Honours) (Application Development).
+
+# Pre-requisites
+* Development IDE (Eclipse/Spring Tools)
+* Frontend/backend tech pack (XAMPP)
+* Spring 2.7.4
+* Git (optional)
