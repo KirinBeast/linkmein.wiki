@@ -253,3 +253,5 @@ spring.mail.properties.mail.smtp.starttls.enable=true
 </html>
 ```
 
+## Run your app
+Here is a video link ，with a short video to demo.
