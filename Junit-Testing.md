@@ -1,4 +1,4 @@
-## 1) Tset create new user
+## 1) Test create new user
 ```
 	@Test
 	public void testCreateNewUser() {
